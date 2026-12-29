@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm Vennela Raghava Konduru</h1>
 
 <h3 align="center">
-  Aspiring Software Engineer | AI & Data Science Student
+  Aspiring Software Engineer | Computer Science & Engineering Student
 </h3>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ---
 
-  <img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20(AI%20%26%20DS)-0052CC?style=for-the-badge" alt="Degree" />
+  <img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20-0052CC?style=for-the-badge" alt="Degree" />
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-FF6F00?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2E7D32?style=for-the-badge" alt="Status" />
 
